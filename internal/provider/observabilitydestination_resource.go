@@ -1468,7 +1468,6 @@ func (r *ObservabilityDestinationResource) Schema(ctx context.Context, req resou
 							},
 							"should_send_metrics": schema.BoolAttribute{
 								Computed:    true,
-								Default:     booldefault.StaticBool(false),
 								Description: `Also send OTLP metrics for each delivered generation to the metrics endpoint, with the same headers. Default: false`,
 							},
 						},
